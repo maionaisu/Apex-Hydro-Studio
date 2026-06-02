@@ -1,0 +1,3 @@
+## 2025-03-01 - Add setBuddy for Custom Layout Support
+**Learning:** In PyQt6, adding an input widget to a custom layout (like QHBoxLayout alongside a QLabel) does not automatically bind the label to the input widget for screen readers. This breaks accessibility.
+**Action:** When creating composite form controls using `QLabel` and an input widget, manually call `QLabel.setBuddy(input_widget)` to explicitly link them for proper screen reader support and keyboard mnemonic focus.
