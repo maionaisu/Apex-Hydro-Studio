@@ -102,6 +102,7 @@ class FormRow(QWidget):
         
         input_widget.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
         
+        lbl.setBuddy(input_widget)
         layout.addWidget(lbl)
         layout.addWidget(input_widget)
 
