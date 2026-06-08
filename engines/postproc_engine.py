@@ -11,7 +11,6 @@ import matplotlib
 import matplotlib.pyplot as plt
 from pyproj import Transformer
 import matplotlib.tri as mtri
-from scipy.spatial import cKDTree
 
 # [CRITICAL GUARD]: Memaksa Matplotlib menggunakan backend 'Agg'
 matplotlib.use('Agg')
@@ -176,10 +175,15 @@ class PostProcEngine:
                 else:
                     raise KeyError("Geometri mesh tidak terdeteksi untuk ekstraksi titik.")
                 
-                # [ENTERPRISE FIX]: KD-Tree Nearest Neighbor Search O(log N)
-                # Jauh lebih cepat dari np.hypot dan hemat RAM untuk mesh berukuran >1GB
-                tree = cKDTree(np.column_stack((ux, uy)))
-                closest_dist, min_idx = tree.query([target_x, target_y])
+                # [ENTERPRISE FIX]: Vectorized Squared Distance + argmin (O(N))
+                # Jauh lebih cepat (menghindari overhead O(N log N) pembangunan tree cKDTree)
+                # untuk query titik tunggal pada mesh berukuran besar. Menggunakan kuadrat jarak
+                # untuk menghindari np.hypot dan hanya mengakarkan hasil minimum.
+                dx = ux - target_x
+                dy = uy - target_y
+                sq_dist = dx**2 + dy**2
+                min_idx = np.argmin(sq_dist)
+                closest_dist = np.sqrt(sq_dist[min_idx])
                 
                 logger.info(f"[VALIDATION] Node mesh terdekat: Index {min_idx}, Jarak {closest_dist:.2f} m")
                 
