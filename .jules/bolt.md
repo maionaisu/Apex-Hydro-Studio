@@ -1,0 +1,3 @@
+## 2024-05-24 - [Optimize Nearest Neighbor Search for Mesh Points]
+**Learning:** For single-point nearest neighbor queries on large unstructured meshes, building a scipy.spatial.cKDTree has significant O(N log N) construction overhead that makes it slower than directly calculating the squared Euclidean distance and using np.argmin (O(N)).
+**Action:** When searching for a single nearest neighbor across large coordinate arrays, avoid building a KD-Tree and use vectorized squared distance computation instead.
