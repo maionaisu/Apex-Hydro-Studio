@@ -5,6 +5,7 @@
 #              and non-collapsing enterprise GUI.
 # ==============================================================================
 import logging
+import re
 from PyQt6.QtWidgets import (
     QWidget, QFrame, QVBoxLayout, QHBoxLayout, QLabel, 
     QPushButton, QSizePolicy, QScrollArea
@@ -111,9 +112,8 @@ class ModernButton(QPushButton):
     Equipped with Async Guard (set_loading) to prevent double-click worker crashes.
     """
     def __init__(self, text: str, btn_type: str = "primary", parent=None):
-        super().__init__(text, parent)
+        super().__init__(parent=parent)
         self.setCursor(Qt.CursorShape.PointingHandCursor)
-        self._original_text = text
         
         if btn_type == "primary":
             self.setObjectName("PrimaryBtn")
@@ -122,6 +122,16 @@ class ModernButton(QPushButton):
         elif btn_type == "danger":
             self.setObjectName("DangerBtn")
             
+        self.setText(text)
+        self._original_text = text
+
+    def setText(self, text: str) -> None:
+        super().setText(text)
+        emoji_pattern = re.compile(r'[\U0001F300-\U0001FAFF\u25A0-\u25FF\u2700-\u27BF\u2600-\u26FF\u2B00-\u2BFF\u2300-\u23FF\uFE0F]+')
+        clean_name = emoji_pattern.sub('', text).strip()
+        if clean_name:
+            self.setAccessibleName(clean_name)
+
     def set_loading(self, is_loading: bool, loading_text: str = "⏳ Memproses...") -> None:
         """[ENTERPRISE SAFEGUARD]: Cegah double-submission / race condition UI."""
         self.setEnabled(not is_loading)
