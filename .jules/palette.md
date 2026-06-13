@@ -1,0 +1,3 @@
+## 2025-02-26 - [FormRow Accessibility Link]
+**Learning:** When creating composite form controls in PyQt6 (e.g., pairing a `QLabel` with an input widget in a custom layout like `FormRow`), accessibility tools cannot automatically associate them without an explicit link, unlike when using `QFormLayout.addRow()`.
+**Action:** Always explicitly use `QLabel.setBuddy(input_widget)` inside custom layout components to ensure screen readers correctly announce the label for the given input field and enable keyboard mnemonic focus.
