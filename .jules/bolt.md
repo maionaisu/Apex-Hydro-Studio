@@ -1,0 +1,3 @@
+## 2025-05-18 - Single Point KD-Tree vs Linear Search
+**Learning:** For single-point nearest neighbor queries on large unstructured meshes (e.g., 1M nodes), calculating the Euclidean distance via linear scan (`(dx**2 + dy**2)`) and taking `np.argmin()` is significantly faster (~0.12s) than constructing a `cKDTree` from scratch (~0.75s). The O(N log N) initialization time for the tree completely outweighs the O(log N) lookup time for a single query.
+**Action:** Replace `cKDTree` with a vectorized linear search (`np.argmin((x - target_x)**2 + (y - target_y)**2)`) when we only need to query a single point.
