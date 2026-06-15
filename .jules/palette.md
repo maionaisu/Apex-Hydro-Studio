@@ -1,0 +1,3 @@
+## 2024-05-25 - Accessibility in Custom Form Layouts
+**Learning:** When building custom composite form controls pairing a `QLabel` with an input widget in a custom layout like `QHBoxLayout`, the accessible name and focus mnemonic are not automatically linked as they are in `QFormLayout`.
+**Action:** Always explicitly use `QLabel.setBuddy(input_widget)` in these custom wrapper widgets (like `FormRow`) to ensure screen readers announce the label for the input field.
