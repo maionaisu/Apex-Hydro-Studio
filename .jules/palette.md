@@ -1,0 +1,3 @@
+## 2024-05-24 - Improve screen reader support for FormRows and ModernButtons
+**Learning:** Screen readers struggle with emojis and can fail to announce unlinked input fields. In PyQt6, `setBuddy` on a `QLabel` requires a `QWidget` and correctly associates the label with the input. We must also strip emojis using precise unicode blocks in `setAccessibleName()` for dynamic text components, recalculating when text changes via overriding `setText()`.
+**Action:** Always link labels to input fields using `setBuddy` when creating composite form controls like `FormRow`. Always strip emojis using targeted regex blocks for `setAccessibleName` on dynamic widgets and keep them synchronized by overriding methods that change the text (e.g. `setText`).
