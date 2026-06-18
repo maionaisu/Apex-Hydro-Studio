@@ -1,0 +1,3 @@
+## 2024-06-18 - Accessibility: Linking Form Labels with Inputs via setBuddy
+**Learning:** In PyQt6 custom compound layout components like `FormRow` that pair a `QLabel` with an input `QWidget`, the label text is inherently disconnected from the input field for screen readers. Because the layout doesn't use `QFormLayout`'s automatic buddy assignment, screen reader users might focus on the input and not hear the label, significantly degrading the accessibility of the form structure.
+**Action:** Always explicitly connect the generated `QLabel` to the corresponding `input_widget` using `lbl.setBuddy(input_widget)` in custom composite layout controls to ensure proper screen reader announcement and keyboard mnemonic focus behavior.

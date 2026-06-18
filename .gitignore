@@ -1,0 +1,6 @@
+*.pyc
+__pycache__/
+*.log
+/Apex_Temp_Buffer/
+/Apex_Data_Exports/
+/Apex_FM_Model_Final/
