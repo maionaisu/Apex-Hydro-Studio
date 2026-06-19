@@ -1,0 +1,3 @@
+## 2024-06-19 - Adding buddy linking to custom form layouts
+**Learning:** When creating composite form controls in PyQt6 (like `FormRow` which pairs a `QLabel` with an input widget in an `QHBoxLayout`), accessibility tools will not automatically associate the label with the input field. `QFormLayout` handles this automatically, but custom layouts require explicitly calling `QLabel.setBuddy(input_widget)`.
+**Action:** Always call `lbl.setBuddy(input_widget)` in custom composite widgets that mimic form rows to ensure screen readers correctly announce the label for the input field and to enable keyboard mnemonic focus.
