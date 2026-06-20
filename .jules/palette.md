@@ -1,0 +1,3 @@
+## 2025-02-27 - Composite Layout Accessibility
+**Learning:** When creating composite form controls using standard layouts like `QHBoxLayout` (instead of `QFormLayout`), explicitly linking the `QLabel` to the input widget via `QLabel.setBuddy(input_widget)` is crucial for screen readers to correctly associate the label with the input.
+**Action:** Always apply `setBuddy()` when using a custom layout pairing a label and an input, avoiding it only when using `QFormLayout.addRow()` which handles it internally.
