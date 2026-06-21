@@ -176,10 +176,14 @@ class PostProcEngine:
                 else:
                     raise KeyError("Geometri mesh tidak terdeteksi untuk ekstraksi titik.")
                 
-                # [ENTERPRISE FIX]: KD-Tree Nearest Neighbor Search O(log N)
-                # Jauh lebih cepat dari np.hypot dan hemat RAM untuk mesh berukuran >1GB
-                tree = cKDTree(np.column_stack((ux, uy)))
-                closest_dist, min_idx = tree.query([target_x, target_y])
+                # ⚡ BOLT OPTIMIZATION: O(N) Squared Euclidean Distance
+                # Building a cKDTree is O(N log N) which is slower for single-point queries
+                # on large arrays compared to a vectorized squared distance calc + np.argmin.
+                dx = ux - target_x
+                dy = uy - target_y
+                sq_dist = dx**2 + dy**2
+                min_idx = np.argmin(sq_dist)
+                closest_dist = np.sqrt(sq_dist[min_idx])
                 
                 logger.info(f"[VALIDATION] Node mesh terdekat: Index {min_idx}, Jarak {closest_dist:.2f} m")
                 
