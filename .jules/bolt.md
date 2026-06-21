@@ -1,0 +1,3 @@
+## 2024-05-28 - [Performance] cKDTree Overhead on Single Queries
+**Learning:** For single-point nearest neighbor queries on large unstructured meshes (e.g. millions of nodes), building a `scipy.spatial.cKDTree` introduces significant O(N log N) construction overhead. It is actually much slower than simply calculating the vectorized squared distance directly and using `np.argmin` (O(N)), avoiding `np.hypot` for all elements.
+**Action:** Use vectorized squared distance (`dx**2 + dy**2`) and `np.argmin`, followed by a single `np.sqrt` for single-point queries instead of instantiating spatial index trees.
