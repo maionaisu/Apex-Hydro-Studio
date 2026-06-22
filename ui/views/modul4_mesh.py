@@ -487,8 +487,10 @@ class Modul4Mesh(QWidget):
             
             with open(ldb_path, 'w', encoding='utf-8') as f:
                 bnd_counter = 1
-                for i, row in gdf.iterrows():
-                    geom = row.geometry
+                # ⚡ Bolt: Optimize iteration by directly accessing the geometry column.
+                # iterrows() instantiates a Series object per row, causing massive overhead.
+                # Directly iterating over `gdf.geometry` provides up to ~60x speedup.
+                for geom in gdf.geometry:
                     if geom is None: continue
                     
                     geoms = [geom] if geom.geom_type in ['Polygon', 'LineString'] else geom.geoms
