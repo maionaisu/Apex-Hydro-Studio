@@ -100,6 +100,9 @@ class FormRow(QWidget):
         lbl.setWordWrap(True)
         lbl.setSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Preferred)
         
+        if input_widget:
+            lbl.setBuddy(input_widget)
+
         input_widget.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
         
         layout.addWidget(lbl)
