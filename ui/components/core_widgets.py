@@ -5,6 +5,7 @@
 #              and non-collapsing enterprise GUI.
 # ==============================================================================
 import logging
+import re
 from PyQt6.QtWidgets import (
     QWidget, QFrame, QVBoxLayout, QHBoxLayout, QLabel, 
     QPushButton, QSizePolicy, QScrollArea
@@ -13,6 +14,8 @@ from PyQt6.QtCore import Qt, QRect, QRectF, QPoint, QEvent
 from PyQt6.QtGui import QPainter, QPainterPath, QColor, QPen
 
 logger = logging.getLogger(__name__)
+
+EMOJI_PATTERN = re.compile('[\U0001F300-\U0001FAFF\u25A0-\u25FF\u2700-\u27BF\u2600-\u26FF\u2B00-\u2BFF\u2300-\u23FF\uFE0F]')
 
 # ==============================================================================
 # 1. FLEXBOX LAYOUT CONTAINERS (THE CURE FOR "CEMET" UI)
@@ -114,6 +117,7 @@ class ModernButton(QPushButton):
         super().__init__(text, parent)
         self.setCursor(Qt.CursorShape.PointingHandCursor)
         self._original_text = text
+        self._update_accessible_name(text)
         
         if btn_type == "primary":
             self.setObjectName("PrimaryBtn")
@@ -122,6 +126,14 @@ class ModernButton(QPushButton):
         elif btn_type == "danger":
             self.setObjectName("DangerBtn")
             
+    def setText(self, text: str) -> None:
+        super().setText(text)
+        self._update_accessible_name(text)
+
+    def _update_accessible_name(self, text: str) -> None:
+        clean_name = EMOJI_PATTERN.sub('', text).strip()
+        self.setAccessibleName(clean_name if clean_name else " ")
+
     def set_loading(self, is_loading: bool, loading_text: str = "⏳ Memproses...") -> None:
         """[ENTERPRISE SAFEGUARD]: Cegah double-submission / race condition UI."""
         self.setEnabled(not is_loading)
