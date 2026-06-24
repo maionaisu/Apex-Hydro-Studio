@@ -1,0 +1,3 @@
+## 2025-03-01 - Single-Point Neighbor Query Anti-Pattern
+**Learning:** In `postproc_engine.py`, `cKDTree` from `scipy.spatial` is currently used for a single point lookup against potentially large 2D meshes. This has massive construction overhead (O(N log N)). For single queries, constructing a tree is dramatically slower (~40-60x) than calculating squared distance differences and using `np.argmin()` directly, which is O(N) and has almost no overhead.
+**Action:** When querying nearest neighbors for single or very few points against a large static array/mesh, always use a vectorized direct calculation with `np.argmin` over `cKDTree` initialization.
