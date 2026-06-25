@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessibility for Composite Form Controls
+ **Learning:** When creating composite form controls in PyQt6 (pairing a QLabel with an input widget in a custom layout), screen readers will not automatically announce the label for the input field.
+ **Action:** Always explicitly link them using `QLabel.setBuddy(input_widget)` to ensure accessibility tools correctly announce the label and enable keyboard mnemonic focus.
