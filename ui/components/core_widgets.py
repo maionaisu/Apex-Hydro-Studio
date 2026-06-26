@@ -103,6 +103,7 @@ class FormRow(QWidget):
         input_widget.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
         
         layout.addWidget(lbl)
+        lbl.setBuddy(input_widget)
         layout.addWidget(input_widget)
 
 class ModernButton(QPushButton):
@@ -114,6 +115,7 @@ class ModernButton(QPushButton):
         super().__init__(text, parent)
         self.setCursor(Qt.CursorShape.PointingHandCursor)
         self._original_text = text
+        self._update_accessible_name(text)
         
         if btn_type == "primary":
             self.setObjectName("PrimaryBtn")
@@ -122,6 +124,18 @@ class ModernButton(QPushButton):
         elif btn_type == "danger":
             self.setObjectName("DangerBtn")
             
+    def setText(self, text: str) -> None:
+        super().setText(text)
+        self._update_accessible_name(text)
+
+    def _update_accessible_name(self, text: str) -> None:
+        import re
+        pattern = '[\U0001F300-\U0001FAFF\u25A0-\u25FF\u2700-\u27BF\u2600-\u26FF\u2B00-\u2BFF\u2300-\u23FF\uFE0F]'
+        cleaned = re.sub(pattern, '', text).strip()
+        if not cleaned:
+            cleaned = " "
+        self.setAccessibleName(cleaned)
+
     def set_loading(self, is_loading: bool, loading_text: str = "⏳ Memproses...") -> None:
         """[ENTERPRISE SAFEGUARD]: Cegah double-submission / race condition UI."""
         self.setEnabled(not is_loading)
