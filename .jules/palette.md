@@ -1,0 +1,3 @@
+## 2025-02-27 - Screen Reader Support for PyQt Emojis and Form Layouts
+**Learning:** Screen readers struggle with emojis, and `setAccessibleName()` on dynamic PyQt6 widgets (like buttons with loading states) doesn't automatically track the visible text. Also, `QLabel.setBuddy(widget)` is necessary when creating composite form controls (e.g. `FormRow`), otherwise accessibility tools won't link the label correctly.
+**Action:** Always override `setText()` on dynamic text widgets to calculate and apply an emoji-stripped `setAccessibleName()`. Use standard string literals with `re` for targeted Unicode stripping, and fallback to a single space if empty. Furthermore, explicitly link labels to input fields using `setBuddy()` within custom layouts.
