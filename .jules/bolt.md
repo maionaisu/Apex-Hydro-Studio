@@ -1,0 +1,3 @@
+## 2024-05-24 - Avoid cKDTree for single-point queries on large meshes
+**Learning:** For single-point nearest neighbor queries on large unstructured meshes, building a scipy.spatial.cKDTree introduces an O(N log N) construction overhead that negates the O(log N) query benefit. It is significantly slower than calculating the squared distance directly and using np.argmin (O(N)).
+**Action:** Always use direct vectorized distance calculation ((x-target_x)**2 + (y-target_y)**2) with np.argmin when querying only one point. Reserve cKDTree for many-to-many point queries where the construction cost is amortized.
