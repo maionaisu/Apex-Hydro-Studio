@@ -1,0 +1,3 @@
+## 2024-05-24 - Dynamic Accessible Names and Buddy Linking
+**Learning:** Screen readers struggle with emojis. However, stripping emojis from `setText` to update `setAccessibleName` causes an accessibility regression for icon-only buttons (leaving them blank) and overwrites manual `setAccessibleName` overrides. The proper approach is to rely on built-in screen reader emoji support or manually set accessible names on a case-by-case basis. Custom form composite widgets still require explicit `setBuddy()` linking.
+**Action:** Always use `setBuddy()` for custom composite form layouts to link labels to inputs. Do not automatically strip emojis or override `setAccessibleName` in base UI components.
