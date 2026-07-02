@@ -136,6 +136,8 @@ class Modul3Tide(QWidget):
             pha.setPlaceholderText("0.00")
             pha.setAlignment(Qt.AlignmentFlag.AlignCenter)
             
+            lbl_k.setBuddy(amp)
+
             self.inp_tides[k] = [amp, pha]
             g2.addWidget(amp, row, col_offset + 1)
             g2.addWidget(pha, row, col_offset + 2)

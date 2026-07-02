@@ -1,0 +1,61 @@
+2026-07-02 10:57:30,933 [INFO] utils.config - [CONFIG] Temporary buffer telah dibersihkan secara atomik.
+2026-07-02 10:57:32,597 [DEBUG] matplotlib - matplotlib data path: /home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data
+2026-07-02 10:57:32,605 [DEBUG] matplotlib - CONFIGDIR=/home/jules/.config/matplotlib
+2026-07-02 10:57:32,607 [DEBUG] matplotlib - interactive is False
+2026-07-02 10:57:32,607 [DEBUG] matplotlib - platform is linux
+2026-07-02 10:57:32,647 [DEBUG] matplotlib - CACHEDIR=/home/jules/.cache/matplotlib
+2026-07-02 10:57:32,649 [DEBUG] matplotlib.font_manager - Using fontManager instance from /home/jules/.cache/matplotlib/fontlist-v3.11.0.json
+2026-07-02 10:57:33,076 [DEBUG] matplotlib.pyplot - Loaded backend Agg version v2.2.
+2026-07-02 10:57:33,903 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:33,936 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:33,992 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:33,995 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:34,041 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:34,098 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:34,227 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:34,273 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:34,283 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:34,298 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:34,396 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:34,650 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-02 10:57:35,393 [DEBUG] numcodecs - Registering codec 'zlib'
+2026-07-02 10:57:35,394 [DEBUG] numcodecs - Registering codec 'gzip'
+2026-07-02 10:57:35,394 [DEBUG] numcodecs - Registering codec 'bz2'
+2026-07-02 10:57:35,395 [DEBUG] numcodecs - Registering codec 'lzma'
+2026-07-02 10:57:35,396 [DEBUG] numcodecs - Registering codec 'blosc'
+2026-07-02 10:57:35,397 [DEBUG] numcodecs - Registering codec 'zstd'
+2026-07-02 10:57:35,398 [DEBUG] numcodecs - Registering codec 'lz4'
+2026-07-02 10:57:35,398 [DEBUG] numcodecs - Registering codec 'astype'
+2026-07-02 10:57:35,398 [DEBUG] numcodecs - Registering codec 'delta'
+2026-07-02 10:57:35,399 [DEBUG] numcodecs - Registering codec 'quantize'
+2026-07-02 10:57:35,399 [DEBUG] numcodecs - Registering codec 'fixedscaleoffset'
+2026-07-02 10:57:35,399 [DEBUG] numcodecs - Registering codec 'packbits'
+2026-07-02 10:57:35,400 [DEBUG] numcodecs - Registering codec 'categorize'
+2026-07-02 10:57:35,400 [DEBUG] numcodecs - Registering codec 'pickle'
+2026-07-02 10:57:35,401 [DEBUG] numcodecs - Registering codec 'base64'
+2026-07-02 10:57:35,402 [DEBUG] numcodecs - Registering codec 'shuffle'
+2026-07-02 10:57:35,402 [DEBUG] numcodecs - Registering codec 'bitround'
+2026-07-02 10:57:35,405 [DEBUG] numcodecs - Registering codec 'crc32'
+2026-07-02 10:57:35,406 [DEBUG] numcodecs - Registering codec 'adler32'
+2026-07-02 10:57:35,406 [DEBUG] numcodecs - Registering codec 'jenkins_lookup3'
+2026-07-02 10:57:35,406 [DEBUG] numcodecs - Registering codec 'json2'
+2026-07-02 10:57:35,407 [DEBUG] numcodecs - Registering codec 'vlen-utf8'
+2026-07-02 10:57:35,408 [DEBUG] numcodecs - Registering codec 'vlen-bytes'
+2026-07-02 10:57:35,408 [DEBUG] numcodecs - Registering codec 'vlen-array'
+2026-07-02 10:57:35,409 [DEBUG] numcodecs - Registering codec 'fletcher32'
+2026-07-02 10:57:35,410 [DEBUG] numcodecs - Registering codec 'crc32c'
+2026-07-02 10:57:35,605 [INFO] hydrolib.core.base.models - Loading data from pvstordt.his
+2026-07-02 10:57:35,606 [INFO] hydrolib.core.base.models - Loading data from pvflowdt.his
+2026-07-02 10:57:35,607 [INFO] hydrolib.core.base.models - Loading data from upflowdt.his
+2026-07-02 10:57:35,608 [INFO] hydrolib.core.base.models - Loading data from upgwlvdt.his
+2026-07-02 10:57:35,609 [INFO] hydrolib.core.base.models - Loading data from grnstrdt.his
+2026-07-02 10:57:35,610 [INFO] hydrolib.core.base.models - Loading data from grnflodt.his
+2026-07-02 10:57:35,610 [INFO] hydrolib.core.base.models - Loading data from ow_lvldt.his
+2026-07-02 10:57:35,611 [INFO] hydrolib.core.base.models - Loading data from ow_excdt.his
+2026-07-02 10:57:35,612 [INFO] hydrolib.core.base.models - Loading data from strflodt.his
+2026-07-02 10:57:35,613 [INFO] hydrolib.core.base.models - Loading data from bndflodt.his
+2026-07-02 10:57:35,614 [INFO] hydrolib.core.base.models - Loading data from plvstrdt.his
+2026-07-02 10:57:35,615 [INFO] hydrolib.core.base.models - Loading data from plvflodt.his
+2026-07-02 10:57:35,616 [INFO] hydrolib.core.base.models - Loading data from balansdt.his
+2026-07-02 10:57:35,617 [INFO] hydrolib.core.base.models - Loading data from cumbaldt.his
+2026-07-02 10:57:35,618 [INFO] hydrolib.core.base.models - Loading data from saltdt.his
