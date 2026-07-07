@@ -1,0 +1,67 @@
+2026-07-07 10:55:30,446 [DEBUG] utils.config - [CONFIG] Inisialisasi direktori aman: models -> /app/Apex_FM_Model_Final
+2026-07-07 10:55:30,447 [DEBUG] utils.config - [CONFIG] Inisialisasi direktori aman: temp -> /app/Apex_Temp_Buffer
+2026-07-07 10:55:30,447 [INFO] utils.config - [CONFIG] Temporary buffer telah dibersihkan secara atomik.
+2026-07-07 10:55:32,597 [DEBUG] matplotlib - matplotlib data path: /home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data
+2026-07-07 10:55:32,605 [DEBUG] matplotlib - CONFIGDIR=/home/jules/.config/matplotlib
+2026-07-07 10:55:32,607 [DEBUG] matplotlib - interactive is False
+2026-07-07 10:55:32,607 [DEBUG] matplotlib - platform is linux
+2026-07-07 10:55:32,680 [DEBUG] matplotlib - CACHEDIR=/home/jules/.cache/matplotlib
+2026-07-07 10:55:32,681 [DEBUG] matplotlib.font_manager - font search path [PosixPath('/home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data/fonts/ttf'), PosixPath('/home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data/fonts/afm'), PosixPath('/home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data/fonts/pdfcorefonts')]
+2026-07-07 10:55:33,186 [INFO] matplotlib.font_manager - Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+2026-07-07 10:55:33,904 [INFO] matplotlib.font_manager - generated new fontManager
+2026-07-07 10:55:34,333 [DEBUG] matplotlib.pyplot - Loaded backend Agg version v2.2.
+2026-07-07 10:55:35,260 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,292 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,345 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,349 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,393 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,447 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,473 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,648 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,659 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,674 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:35,770 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:36,015 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-07 10:55:36,796 [DEBUG] numcodecs - Registering codec 'zlib'
+2026-07-07 10:55:36,797 [DEBUG] numcodecs - Registering codec 'gzip'
+2026-07-07 10:55:36,797 [DEBUG] numcodecs - Registering codec 'bz2'
+2026-07-07 10:55:36,798 [DEBUG] numcodecs - Registering codec 'lzma'
+2026-07-07 10:55:36,799 [DEBUG] numcodecs - Registering codec 'blosc'
+2026-07-07 10:55:36,800 [DEBUG] numcodecs - Registering codec 'zstd'
+2026-07-07 10:55:36,801 [DEBUG] numcodecs - Registering codec 'lz4'
+2026-07-07 10:55:36,801 [DEBUG] numcodecs - Registering codec 'astype'
+2026-07-07 10:55:36,802 [DEBUG] numcodecs - Registering codec 'delta'
+2026-07-07 10:55:36,802 [DEBUG] numcodecs - Registering codec 'quantize'
+2026-07-07 10:55:36,803 [DEBUG] numcodecs - Registering codec 'fixedscaleoffset'
+2026-07-07 10:55:36,803 [DEBUG] numcodecs - Registering codec 'packbits'
+2026-07-07 10:55:36,803 [DEBUG] numcodecs - Registering codec 'categorize'
+2026-07-07 10:55:36,804 [DEBUG] numcodecs - Registering codec 'pickle'
+2026-07-07 10:55:36,804 [DEBUG] numcodecs - Registering codec 'base64'
+2026-07-07 10:55:36,805 [DEBUG] numcodecs - Registering codec 'shuffle'
+2026-07-07 10:55:36,806 [DEBUG] numcodecs - Registering codec 'bitround'
+2026-07-07 10:55:36,809 [DEBUG] numcodecs - Registering codec 'crc32'
+2026-07-07 10:55:36,810 [DEBUG] numcodecs - Registering codec 'adler32'
+2026-07-07 10:55:36,810 [DEBUG] numcodecs - Registering codec 'jenkins_lookup3'
+2026-07-07 10:55:36,810 [DEBUG] numcodecs - Registering codec 'json2'
+2026-07-07 10:55:36,811 [DEBUG] numcodecs - Registering codec 'vlen-utf8'
+2026-07-07 10:55:36,812 [DEBUG] numcodecs - Registering codec 'vlen-bytes'
+2026-07-07 10:55:36,812 [DEBUG] numcodecs - Registering codec 'vlen-array'
+2026-07-07 10:55:36,813 [DEBUG] numcodecs - Registering codec 'fletcher32'
+2026-07-07 10:55:36,814 [DEBUG] numcodecs - Registering codec 'crc32c'
+2026-07-07 10:55:37,136 [INFO] hydrolib.core.base.models - Loading data from pvstordt.his
+2026-07-07 10:55:37,137 [INFO] hydrolib.core.base.models - Loading data from pvflowdt.his
+2026-07-07 10:55:37,138 [INFO] hydrolib.core.base.models - Loading data from upflowdt.his
+2026-07-07 10:55:37,139 [INFO] hydrolib.core.base.models - Loading data from upgwlvdt.his
+2026-07-07 10:55:37,140 [INFO] hydrolib.core.base.models - Loading data from grnstrdt.his
+2026-07-07 10:55:37,141 [INFO] hydrolib.core.base.models - Loading data from grnflodt.his
+2026-07-07 10:55:37,141 [INFO] hydrolib.core.base.models - Loading data from ow_lvldt.his
+2026-07-07 10:55:37,142 [INFO] hydrolib.core.base.models - Loading data from ow_excdt.his
+2026-07-07 10:55:37,143 [INFO] hydrolib.core.base.models - Loading data from strflodt.his
+2026-07-07 10:55:37,144 [INFO] hydrolib.core.base.models - Loading data from bndflodt.his
+2026-07-07 10:55:37,145 [INFO] hydrolib.core.base.models - Loading data from plvstrdt.his
+2026-07-07 10:55:37,146 [INFO] hydrolib.core.base.models - Loading data from plvflodt.his
+2026-07-07 10:55:37,147 [INFO] hydrolib.core.base.models - Loading data from balansdt.his
+2026-07-07 10:55:37,147 [INFO] hydrolib.core.base.models - Loading data from cumbaldt.his
+2026-07-07 10:55:37,148 [INFO] hydrolib.core.base.models - Loading data from saltdt.his
+2026-07-07 10:55:38,381 [INFO] ApexMaster - Membangun arsitektur modul D-Flow FM & SWAN...
+2026-07-07 10:55:39,518 [INFO] ApexMaster - Apex Hydro-Studio siap untuk simulasi riset.
