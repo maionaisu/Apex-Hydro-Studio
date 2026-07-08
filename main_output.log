@@ -1,0 +1,190 @@
+2026-07-08 11:07:17,650 [DEBUG] utils.config - [CONFIG] Inisialisasi direktori aman: models -> /app/Apex_FM_Model_Final
+2026-07-08 11:07:17,650 [DEBUG] utils.config - [CONFIG] Inisialisasi direktori aman: temp -> /app/Apex_Temp_Buffer
+2026-07-08 11:07:17,651 [INFO] utils.config - [CONFIG] Temporary buffer telah dibersihkan secara atomik.
+2026-07-08 11:07:19,590 [DEBUG] matplotlib - matplotlib data path: /home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data
+2026-07-08 11:07:19,598 [DEBUG] matplotlib - CONFIGDIR=/home/jules/.config/matplotlib
+2026-07-08 11:07:19,600 [DEBUG] matplotlib - interactive is False
+2026-07-08 11:07:19,600 [DEBUG] matplotlib - platform is linux
+2026-07-08 11:07:19,673 [DEBUG] matplotlib - CACHEDIR=/home/jules/.cache/matplotlib
+2026-07-08 11:07:19,673 [DEBUG] matplotlib.font_manager - font search path [PosixPath('/home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data/fonts/ttf'), PosixPath('/home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data/fonts/afm'), PosixPath('/home/jules/.pyenv/versions/3.12.13/lib/python3.12/site-packages/matplotlib/mpl-data/fonts/pdfcorefonts')]
+2026-07-08 11:07:20,463 [INFO] matplotlib.font_manager - Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Non-scalable fonts are not supported
+2026-07-08 11:07:20,859 [INFO] matplotlib.font_manager - generated new fontManager
+2026-07-08 11:07:21,274 [DEBUG] matplotlib.pyplot - Loaded backend Agg version v2.2.
+2026-07-08 11:07:22,174 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,205 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,257 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,260 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,305 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,360 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,383 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,537 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,547 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,561 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,656 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:22,898 [INFO] hydrolib.core.dflowfm.ini.models - Dropped unset keys: []
+2026-07-08 11:07:23,602 [DEBUG] numcodecs - Registering codec 'zlib'
+2026-07-08 11:07:23,602 [DEBUG] numcodecs - Registering codec 'gzip'
+2026-07-08 11:07:23,603 [DEBUG] numcodecs - Registering codec 'bz2'
+2026-07-08 11:07:23,603 [DEBUG] numcodecs - Registering codec 'lzma'
+2026-07-08 11:07:23,605 [DEBUG] numcodecs - Registering codec 'blosc'
+2026-07-08 11:07:23,605 [DEBUG] numcodecs - Registering codec 'zstd'
+2026-07-08 11:07:23,606 [DEBUG] numcodecs - Registering codec 'lz4'
+2026-07-08 11:07:23,606 [DEBUG] numcodecs - Registering codec 'astype'
+2026-07-08 11:07:23,607 [DEBUG] numcodecs - Registering codec 'delta'
+2026-07-08 11:07:23,607 [DEBUG] numcodecs - Registering codec 'quantize'
+2026-07-08 11:07:23,607 [DEBUG] numcodecs - Registering codec 'fixedscaleoffset'
+2026-07-08 11:07:23,608 [DEBUG] numcodecs - Registering codec 'packbits'
+2026-07-08 11:07:23,608 [DEBUG] numcodecs - Registering codec 'categorize'
+2026-07-08 11:07:23,608 [DEBUG] numcodecs - Registering codec 'pickle'
+2026-07-08 11:07:23,609 [DEBUG] numcodecs - Registering codec 'base64'
+2026-07-08 11:07:23,610 [DEBUG] numcodecs - Registering codec 'shuffle'
+2026-07-08 11:07:23,610 [DEBUG] numcodecs - Registering codec 'bitround'
+2026-07-08 11:07:23,613 [DEBUG] numcodecs - Registering codec 'crc32'
+2026-07-08 11:07:23,614 [DEBUG] numcodecs - Registering codec 'adler32'
+2026-07-08 11:07:23,614 [DEBUG] numcodecs - Registering codec 'jenkins_lookup3'
+2026-07-08 11:07:23,614 [DEBUG] numcodecs - Registering codec 'json2'
+2026-07-08 11:07:23,615 [DEBUG] numcodecs - Registering codec 'vlen-utf8'
+2026-07-08 11:07:23,615 [DEBUG] numcodecs - Registering codec 'vlen-bytes'
+2026-07-08 11:07:23,615 [DEBUG] numcodecs - Registering codec 'vlen-array'
+2026-07-08 11:07:23,616 [DEBUG] numcodecs - Registering codec 'fletcher32'
+2026-07-08 11:07:23,617 [DEBUG] numcodecs - Registering codec 'crc32c'
+2026-07-08 11:07:23,938 [INFO] hydrolib.core.base.models - Loading data from pvstordt.his
+2026-07-08 11:07:23,939 [INFO] hydrolib.core.base.models - Loading data from pvflowdt.his
+2026-07-08 11:07:23,940 [INFO] hydrolib.core.base.models - Loading data from upflowdt.his
+2026-07-08 11:07:23,941 [INFO] hydrolib.core.base.models - Loading data from upgwlvdt.his
+2026-07-08 11:07:23,942 [INFO] hydrolib.core.base.models - Loading data from grnstrdt.his
+2026-07-08 11:07:23,943 [INFO] hydrolib.core.base.models - Loading data from grnflodt.his
+2026-07-08 11:07:23,944 [INFO] hydrolib.core.base.models - Loading data from ow_lvldt.his
+2026-07-08 11:07:23,945 [INFO] hydrolib.core.base.models - Loading data from ow_excdt.his
+2026-07-08 11:07:23,946 [INFO] hydrolib.core.base.models - Loading data from strflodt.his
+2026-07-08 11:07:23,947 [INFO] hydrolib.core.base.models - Loading data from bndflodt.his
+2026-07-08 11:07:23,948 [INFO] hydrolib.core.base.models - Loading data from plvstrdt.his
+2026-07-08 11:07:23,949 [INFO] hydrolib.core.base.models - Loading data from plvflodt.his
+2026-07-08 11:07:23,950 [INFO] hydrolib.core.base.models - Loading data from balansdt.his
+2026-07-08 11:07:23,951 [INFO] hydrolib.core.base.models - Loading data from cumbaldt.his
+2026-07-08 11:07:23,951 [INFO] hydrolib.core.base.models - Loading data from saltdt.his
+2026-07-08 11:07:25,188 [INFO] ApexMaster - Membangun arsitektur modul D-Flow FM & SWAN...
+Unknown property overflow
+QRhiGles2: Failed to create temporary context
+QRhiGles2: Failed to create context
+Failed to create RHI for backend: OpenGL
+This plugin does not support createPlatformVulkanInstance
+QVulkanInstance: Failed to initialize Vulkan
+GBM is not supported with the current configuration and Vulkan is not available. Fallback to software rendering.
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+Unknown property overflow
+2026-07-08 11:07:26,273 [INFO] ApexMaster - Apex Hydro-Studio siap untuk simulasi riset.
+GPUInfo not initialized on GpuInfoUpdate
