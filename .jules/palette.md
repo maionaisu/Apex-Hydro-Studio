@@ -1,0 +1,3 @@
+## 2024-05-15 - Explicitly link QLabels to inputs in custom composite form widgets
+**Learning:** When building composite form components (like `FormRow`) with a QLabel adjacent to an input widget, screen readers will not associate them automatically unless explicitly linked.
+**Action:** Always use `QLabel.setBuddy(input_widget)` within custom form layouts to explicitly map the label to the corresponding `QWidget` input.
